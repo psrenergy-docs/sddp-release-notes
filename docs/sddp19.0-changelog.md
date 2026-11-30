@@ -5,6 +5,17 @@ nav_order: 2
 layout: default
 ---
 
+# SDDP 19.0.1rc9
+📅 Date: 2026-11-30<br>
+🔗 Download:
+[Windows](https://www.psr-inc.com/app/link/?t=d&f=sddp-19.0.1rc9-setup.zip)
+\|
+[Linux](https://www.psr-inc.com/app/link/?t=d&f=sddp-19.0.1rc9-setup-linux.bin)
+
+## Operation Planning Module (SDDP)
+###  Fixed issues
+  * Fixed an issue related to memory consumption that could lead to stack overflow for cases with large electrical networks
+
 # SDDP 19.0.1rc8
 📅 Date: 2026-11-27<br>
 🔗 Download:
