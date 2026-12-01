@@ -5,6 +5,18 @@ nav_order: 2
 layout: default
 ---
 
+# SDDP 19.0.1
+📅 Date: 2026-12-01<br>
+🔗 Download:
+[Windows](https://www.psr-inc.com/app/link/?t=d&f=sddp-19.0.1-setup.zip)
+\|
+[Linux](https://www.psr-inc.com/app/link/?t=d&f=sddp-19.0.1-setup-linux.bin)
+
+## Operation Planning Module (SDDP)
+###  Fixed issues
+  * Fixed an issue that disabled the representation of random outages of circuits, transformers and renewable plants
+
+
 # SDDP 19.0.1rc9
 📅 Date: 2026-11-30<br>
 🔗 Download:
