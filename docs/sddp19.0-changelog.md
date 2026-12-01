@@ -10,6 +10,8 @@ layout: default
 🔗 Download:
 [Windows](https://www.psr-inc.com/app/link/?t=d&f=sddp-19.0.1-setup.zip)
 \|
+[Windows (Offline)](https://www.psr-inc.com/app/link/?t=d&f=sddp-19.0.1-setup-offline.zip)
+\|
 [Linux](https://www.psr-inc.com/app/link/?t=d&f=sddp-19.0.1-setup-linux.bin)
 
 ## Operation Planning Module (SDDP)
@@ -22,6 +24,8 @@ layout: default
 🔗 Download:
 [Windows](https://www.psr-inc.com/app/link/?t=d&f=sddp-19.0.1rc9-setup.zip)
 \|
+[Windows (Offline)](https://www.psr-inc.com/app/link/?t=d&f=sddp-19.0.1rc9-setup-offline.zip)
+\|
 [Linux](https://www.psr-inc.com/app/link/?t=d&f=sddp-19.0.1rc9-setup-linux.bin)
 
 ## Operation Planning Module (SDDP)
@@ -32,6 +36,8 @@ layout: default
 📅 Date: 2026-11-27<br>
 🔗 Download:
 [Windows](https://www.psr-inc.com/app/link/?t=d&f=sddp-19.0.1rc8-setup.zip)
+\|
+[Windows (Offline)](https://www.psr-inc.com/app/link/?t=d&f=sddp-19.0.1rc8-setup-offline.zip)
 \|
 [Linux](https://www.psr-inc.com/app/link/?t=d&f=sddp-19.0.1rc8-setup-linux.bin)
 
@@ -57,6 +63,8 @@ layout: default
 🔗 Download:
 [Windows](https://www.psr-inc.com/app/link/?t=d&f=sddp-19.0.1rc7-setup.zip)
 \|
+[Windows (Offline)](https://www.psr-inc.com/app/link/?t=d&f=sddp-19.0.1rc7-setup-offline.zip)
+\|
 [Linux](https://www.psr-inc.com/app/link/?t=d&f=sddp-19.0.1rc7-setup-linux.bin)
 
 ## Operation Planning Module (SDDP)
@@ -68,6 +76,8 @@ layout: default
 📅 Date: 2026-11-23<br>
 🔗 Download:
 [Windows](https://www.psr-inc.com/app/link/?t=d&f=sddp-19.0.1rc6-setup.zip)
+\|
+[Windows (Offline)](https://www.psr-inc.com/app/link/?t=d&f=sddp-19.0.1rc6-setup-offline.zip)
 \|
 [Linux](https://www.psr-inc.com/app/link/?t=d&f=sddp-19.0.1rc6-setup-linux.bin)
 
@@ -81,6 +91,8 @@ layout: default
 🔗 Download:
 [Windows](https://www.psr-inc.com/app/link/?t=d&f=sddp-19.0.1rc5-setup.zip)
 \|
+[Windows (Offline)](https://www.psr-inc.com/app/link/?t=d&f=sddp-19.0.1rc5-setup-offline.zip)
+\|
 [Linux](https://www.psr-inc.com/app/link/?t=d&f=sddp-19.0.1rc5-setup-linux.bin)
 
 ## Operation Planning Module (SDDP)
@@ -93,6 +105,8 @@ layout: default
 🔗 Download:
 [Windows](https://www.psr-inc.com/app/link/?t=d&f=sddp-19.0.1rc4-setup.zip)
 \|
+[Windows (Offline)](https://www.psr-inc.com/app/link/?t=d&f=sddp-19.0.1rc4-setup-offline.zip)
+\|
 [Linux](https://www.psr-inc.com/app/link/?t=d&f=sddp-19.0.1rc4-setup-linux.bin)
 
 ## Operation Planning Module (SDDP)
@@ -104,6 +118,8 @@ layout: default
 📅 Date: 2026-11-18<br>
 🔗 Download:
 [Windows](https://www.psr-inc.com/app/link/?t=d&f=sddp-19.0.1rc3-setup.zip)
+\|
+[Windows (Offline)](https://www.psr-inc.com/app/link/?t=d&f=sddp-19.0.1rc3-setup-offline.zip)
 \|
 [Linux](https://www.psr-inc.com/app/link/?t=d&f=sddp-19.0.1rc3-setup-linux.bin)
 
@@ -120,6 +136,8 @@ layout: default
 🔗 Download:
 [Windows](https://www.psr-inc.com/app/link/?t=d&f=sddp-19.0.1rc2-setup.zip)
 \|
+[Windows (Offline)](https://www.psr-inc.com/app/link/?t=d&f=sddp-19.0.1rc2-setup-offline.zip)
+\|
 [Linux](https://www.psr-inc.com/app/link/?t=d&f=sddp-19.0.1rc2-setup-linux.bin)
 
 ## Operation Planning Module (SDDP)
@@ -134,6 +152,8 @@ layout: default
 🔗 Download:
 [Windows](https://www.psr-inc.com/app/link/?t=d&f=sddp-19.0.1rc1-setup.zip)
 \|
+[Windows (Offline)](https://www.psr-inc.com/app/link/?t=d&f=sddp-19.0.1rc1-setup-offline.zip)
+\|
 [Linux](https://www.psr-inc.com/app/link/?t=d&f=sddp-19.0.1rc1-setup-linux.bin)
 
 ## Operation Planning Module (SDDP)
@@ -146,6 +166,8 @@ layout: default
 📅 Date: 2026-11-12<br>
 🔗 Download:
 [Windows](https://www.psr-inc.com/app/link/?t=d&f=sddp-19.0.0-setup.zip)
+\|
+[Windows (Offline)](https://www.psr-inc.com/app/link/?t=d&f=sddp-19.0.0-setup-offline.zip)
 \|
 [Linux](https://www.psr-inc.com/app/link/?t=d&f=sddp-19.0.0-setup-linux.bin)
 
