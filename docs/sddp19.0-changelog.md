@@ -5,6 +5,21 @@ nav_order: 2
 layout: default
 ---
 
+# SDDP 19.0.2rc1
+📅 Date: 2026-12-01<br>
+🔗 Download:
+[Windows](https://www.psr-inc.com/app/link/?t=d&f=sddp-19.0.2rc1-setup.zip)
+\|
+[Windows (Offline)](https://www.psr-inc.com/app/link/?t=d&f=sddp-19.0.2rc1-setup-offline.zip)
+\|
+[Linux](https://www.psr-inc.com/app/link/?t=d&f=sddp-19.0.2rc1-setup-linux.bin)
+
+## Expansion Planning Module (OptGen)
+###  Fixed issues
+  * Fixed an issue that kept transmission expansion projects out of operation in the final simulation for some years after they were built.
+  * Fixed an issue that caused the operative lifetime of transmission expansion projects to be ignored.
+  * Fixed an issue that left the AC interconnection and DC link capacity outputs without data in OptGen 2.
+
 # SDDP 19.0.1
 📅 Date: 2026-12-01<br>
 🔗 Download:
