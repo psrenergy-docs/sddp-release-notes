@@ -17,6 +17,8 @@ layout: default
 ## Operation Planning Module (SDDP)
 ### Fixed issues
   * Fixed an issue with supply chain long-term storages that was causing a problem with the chronology of the storage level between stages
+  * Hourly representation
+    * Fixed minimum up and down times and maximum start-ups of multi-fuel thermal plants with reserve
 
 
 # SDDP 18.0.13rc6
