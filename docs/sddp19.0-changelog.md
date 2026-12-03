@@ -5,6 +5,20 @@ nav_order: 2
 layout: default
 ---
 
+# SDDP 19.0.2rc2
+📅 Date: 2026-12-03<br>
+🔗 Download:
+[Windows](https://www.psr-inc.com/app/link/?t=d&f=sddp-19.0.2rc2-setup.zip)
+\|
+[Windows (Offline)](https://www.psr-inc.com/app/link/?t=d&f=sddp-19.0.2rc2-setup-offline.zip)
+\|
+[Linux](https://www.psr-inc.com/app/link/?t=d&f=sddp-19.0.2rc2-setup-linux.bin)
+
+## Operation Planning Module (SDDP)
+### Fixed issues
+  * Hourly representation
+    * Fixed the formulation to prevent renewable plants from participating in RPD joint reserves
+
 # SDDP 19.0.2rc1
 📅 Date: 2026-12-02<br>
 🔗 Download:
