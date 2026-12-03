@@ -6,7 +6,7 @@ layout: default
 ---
 
 # SDDP 19.0.2rc1
-📅 Date: 2026-12-01<br>
+📅 Date: 2026-12-02<br>
 🔗 Download:
 [Windows](https://www.psr-inc.com/app/link/?t=d&f=sddp-19.0.2rc1-setup.zip)
 \|
