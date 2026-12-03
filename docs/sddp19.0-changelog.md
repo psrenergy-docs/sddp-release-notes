@@ -14,11 +14,26 @@ layout: default
 \|
 [Linux](https://www.psr-inc.com/app/link/?t=d&f=sddp-19.0.2rc1-setup-linux.bin)
 
+## Operation Planning Module (SDDP)
+###  New Features and Improvements
+  * Generic constraints now accept joint reserve terms of thermal and renewable plants (upward) and of thermal, hydro and battery plants (downward)
+
+### Fixed issues
+  * Thermal and hydro capacity margin outputs now have the same definition in block and hourly representation
+  * Fixed the storage limits of batteries in upward and downward exclusive joint reserves
+  * Hourly representation
+    * Fixed the minimum flow penalty of waterways
+    * Fixed joint reserve and battery terms in generic constraints
+
 ## Expansion Planning Module (OptGen)
 ###  Fixed issues
   * Fixed an issue that kept transmission expansion projects out of operation in the final simulation for some years after they were built.
   * Fixed an issue that caused the operative lifetime of transmission expansion projects to be ignored.
   * Fixed an issue that left the AC interconnection and DC link capacity outputs without data in OptGen 2.
+
+## Graphical user interface
+###  Fixed issues
+  * Fixed the conversion of databases older than v18 when opening them in v19
 
 # SDDP 19.0.1
 📅 Date: 2026-12-01<br>
@@ -85,6 +100,16 @@ layout: default
 ## Operation Planning Module (SDDP)
 ###  Fixed issues
   * Fixed an issue in the execution of the DPR calculator
+  * Hourly representation
+    * Fixed hydro bypass flow when filling dead storage
+    * Fixed reserve direction in circuit limits and sum constraints
+    * Fixed DC link quadratic losses in the bus balance
+    * Fixed flexible demand deficit and shifting window
+    * Fixed reserve limits of batteries and unit-represented thermal plants
+    * Fixed joint hydro/battery upward reserve in generic constraints
+    * Fixed start-up cost of thermal plants without cooling times
+    * Fixed hours on/off count of thermal plants across stages
+    * Fixed target storage of fuel reservoirs and gas emissions
 
 
 # SDDP 19.0.1rc6
