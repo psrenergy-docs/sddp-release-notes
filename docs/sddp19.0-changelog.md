@@ -5,6 +5,24 @@ nav_order: 2
 layout: default
 ---
 
+# SDDP 19.0.2rc3
+📅 Date: 2026-12-09<br>
+🔗 Download:
+[Windows](https://www.psr-inc.com/app/link/?t=d&f=sddp-19.0.2rc3-setup.zip)
+\|
+[Windows (Offline)](https://www.psr-inc.com/app/link/?t=d&f=sddp-19.0.2rc3-setup-offline.zip)
+\|
+[Linux](https://www.psr-inc.com/app/link/?t=d&f=sddp-19.0.2rc3-setup-linux.bin)
+
+## Graphical user interface
+###  Fixed issues
+  * Fixed an issue with thermal available capacity in Firm capacity/energy in Expansion planning screen
+
+## Expansion Planning Module (OptGen)
+### Fixed issues
+  * Fixed an issue with initial condition of hydro inflows when using rolling horizon strategy with historical inflows
+  * Fixed an issue with OptGen restart when the case finishes with an error (instead of crashing)
+
 # SDDP 19.0.2rc2
 📅 Date: 2026-12-03<br>
 🔗 Download:
