@@ -14,7 +14,24 @@ layout: default
 \|
 [Linux](https://www.psr-inc.com/app/link/?t=d&f=sddp-19.0.2rc3-setup-linux.bin)
 
+## Operation Planning Module (SDDP)
+## Fixed issues
+  * Fixed the minimum generation of hydro plants read from the CSV hydro configuration file
+  * Fixed the storage of energy supply chain storages passed from one stage to the next with weekly typical days
+  * Fixed the generic constraint terms of system generation, demand and net generation, which now take the same variables and coefficients as the load balance
+  * Fixed the future cost function of cases with variable production coefficient and generic constraints on system generation or net generation
+  * Fixed the association of joint reserves with their reserve areas
+  * Fixed the per-plant secondary reserve outputs and reserve cost in reserves with one constraint per backed element
+  * Fixed the maintenance of batteries in the additional years and in the static configuration
+  * Hourly representation
+    * Fixed an issue with multi-fuel thermal plants representation that led to inconsistencies in the minimum generation requirement of these units
+    * Fixed the non-exclusive joint reserve of a plant, which was counted more than once in the constraints that take reserves of more than one direction
+    * Fixed the reserve limits of CSP plants that back non-exclusive joint reserves
+
 ## Graphical user interface
+### New Features and Improvements
+  * The execution window can show the SDDP execution monitor in place of the execution log, with the "Execution monitor" switch
+
 ###  Fixed issues
   * Fixed an issue with thermal available capacity in Firm capacity/energy in Expansion planning screen
 
