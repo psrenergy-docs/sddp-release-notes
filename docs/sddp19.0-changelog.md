@@ -5,6 +5,33 @@ nav_order: 2
 layout: default
 ---
 
+# SDDP 19.0.2
+📅 Date: 2026-12-15<br>
+🔗 Download:
+[Windows](https://www.psr-inc.com/app/link/?t=d&f=sddp-19.0.2-setup.zip)
+\|
+[Windows (Offline)](https://www.psr-inc.com/app/link/?t=d&f=sddp-19.0.2-setup-offline.zip)
+\|
+[Linux](https://www.psr-inc.com/app/link/?t=d&f=sddp-19.0.2-setup-linux.bin)
+
+## Expansion Planning Module (OptGen)
+### Fixed issues
+#### OptGen 1
+  * Fixes rolling horizon runs with historical inflows when the historical series needs to be repeated for the initial hydrological year.
+#### OptGen 2
+  * Fixed an error related to the restart functionality
+  * Add slack variable to minimum turbining constraints of hydro plants
+  * Multi-stage generic constraints now count every stage of each season (weekly studies)
+  * Fixed an error related to Battery O&M cost in objective function
+  * Fixed generic constraints with generation of multi-fuel thermal plants
+  * Fixed fuel availability with fuel storage, which prevented moving fuel between stages
+  * Fixed an error related to demand variable in interpolation constraints
+  * Fixed the secondary reserve limit of CSP plants
+  * Fixed reserve sharing between areas when an area has no requirement of its own
+  * Interconnections and circuits replaced by projects no longer carry shared reserve
+  * Fixed the generation reserve requirement output, which showed misaligned columns
+  * Fixed the fuel offtake output, which double counted contract renewal stages
+
 # SDDP 19.0.2rc3
 📅 Date: 2026-12-09<br>
 🔗 Download:
