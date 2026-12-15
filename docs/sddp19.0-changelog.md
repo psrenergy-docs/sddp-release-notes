@@ -14,6 +14,20 @@ layout: default
 \|
 [Linux](https://www.psr-inc.com/app/link/?t=d&f=sddp-19.0.2-setup-linux.bin)
 
+## Operation Planning Module (SDDP)
+### New Features and Improvements
+  * New output "Renewable station: generation", with the generation of the renewable plants aggregated by renewable station
+
+### Fixed issues
+  * Fixed the future cost function calculation for cases with multi-stage generic constraints
+  * Fixed the future cost function calculation for cases with generic constraints that have terms of initial storage of hydro plants
+  * Fixed an issue that could prevent the execution of cases with fuel contracts or fuel reservoirs in more than one system
+  * Improved the hydro non-controllable spillage model with the typical days representation, to prevent numerical issues
+  * Fixed the removal of temporary files at the end of the execution on Linux, which failed in hourly studies with a large number of stages and scenarios
+  * Hourly representation
+    * Fixed joint reserves with backed elements, in which elements that are only backed were also treated as reserve providers
+    * Fixed the gas emission constraint, to consider the terminal function option defined in the case
+
 ## Expansion Planning Module (OptGen)
 ### Fixed issues
 #### OptGen 1
