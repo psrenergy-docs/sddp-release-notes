@@ -46,6 +46,11 @@ layout: default
   * Fixed the generation reserve requirement output, which showed misaligned columns
   * Fixed the fuel offtake output, which double counted contract renewal stages
 
+## Short-Term Scheduling Module (NCP)
+### Fixed issues
+  * Fixed time series with time steps of 20, 12, 10, 6, 4, 3, 2 and 1 minutes, which were read at hourly resolution
+  * Fixed the storage change in the executive summary report, whose minus sign was shown as "?"
+
 # SDDP 19.0.2rc3
 📅 Date: 2026-12-09<br>
 🔗 Download:
@@ -80,6 +85,14 @@ layout: default
 ### Fixed issues
   * Fixed an issue with initial condition of hydro inflows when using rolling horizon strategy with historical inflows
   * Fixed an issue with OptGen restart when the case finishes with an error (instead of crashing)
+
+## Short-Term Scheduling Module (NCP)
+### New Features and Improvements
+  * NCP writes the run statistics file ncpstat.psr at the end of each run
+
+### Fixed issues
+  * Fixed the minimum flow penalty of waterways, which was applied only when a chronological minimum flow was defined
+  * Fixed the non-exclusive joint reserve of a plant, which was counted more than once in the constraints that take reserves of more than one direction
 
 # SDDP 19.0.2rc2
 📅 Date: 2026-12-03<br>
@@ -137,6 +150,13 @@ layout: default
 ## Operation Planning Module (SDDP)
 ###  Fixed issues
   * Fixed an issue that disabled the representation of random outages of circuits, transformers and renewable plants
+
+## Short-Term Scheduling Module (NCP)
+### Fixed issues
+  * Fixed the unit of the fixed penalty of joint reserves, which is now read in k$/MWh (legacy NCP cases are converted from $/MWh)
+  * Fixed the maximum injection of fuel reservoirs, which forced the injection to zero when no maximum was given
+  * Fixed the final storage of hydro plants in generic constraints with a stage or custom time window, which summed every hour instead of taking the last one
+  * Fixed the downward and non-spinning joint reserve outputs, which repeated values of the upward reserve
 
 
 # SDDP 19.0.1rc9
@@ -201,6 +221,16 @@ layout: default
     * Fixed hours on/off count of thermal plants across stages
     * Fixed target storage of fuel reservoirs and gas emissions
 
+## Short-Term Scheduling Module (NCP)
+### New Features and Improvements
+  * Added generation offers in p.u. of the available capacity
+  * Enhancement in the full transmission network representation model
+
+### Fixed issues
+  * Fixed the value of the water in transit at the end of the horizon, which could lead reservoirs to be emptied into the water travel time
+  * Fixed the minimum total outflow of hydro plants, which was ignored when no chronological value was given
+  * Fixed the storage of energy supply chain storages without storage capacity and of future ones
+
 
 # SDDP 19.0.1rc6
 📅 Date: 2026-11-23<br>
@@ -228,6 +258,11 @@ layout: default
 ## Operation Planning Module (SDDP)
 ### Fixed issues
   * Fixed issue on internal data loading procedure that could lead to memory corruption and crash the execution  
+
+## Short-Term Scheduling Module (NCP)
+### New Features and Improvements
+  * The data validation report groups the violations of each element and check over time, instead of one line per time step
+  * The data validation report is written in the language of the case (English, Spanish or Portuguese)
 
 
 # SDDP 19.0.1rc4
@@ -260,6 +295,12 @@ layout: default
     * Hourly solution status now distinguishes infeasible problems from problems without a solution for other reasons,
       such as the time limit
 
+## Short-Term Scheduling Module (NCP)
+### New Features and Improvements
+  * Added the execution options presolve, crossover, MIP horizon and absolute tolerance
+  * Added the hydro plant option to not allow spillage
+  * The execution status now distinguishes infeasible problems from problems without a solution for other reasons, such as the time limit
+
 
 # SDDP 19.0.1rc2
 📅 Date: 2026-11-17<br>
@@ -275,6 +316,22 @@ layout: default
   * Added generation offers in percentage of the available capacity
 ###  Fixed issues
   * Fixed an issue with the handling of default parameters for DPR-type reserves when parameter fields are empty
+
+## Short-Term Scheduling Module (NCP)
+### New Features and Improvements
+  * Added an executive summary report (NCP-summary.pdf), written in the language of the case at the end of each successful run, with the case information, solver statistics, main results and charts
+
+### Fixed issues
+  * NCP no longer deletes the sddp.log file at the start of the run
+  * Fixed the target turbined water constraints of hydro plants, which were ignored
+  * Fixed the fuel constraints, whose limit was read as zero and which could stop the execution with an error
+  * Fixed the inflows of the hybrid execution, which were zero
+  * Fixed the reserve scenarios, which took the value of the previous hour
+  * Fixed hydro plants represented by units whose generation grid has too few points, which had their generation forced to zero
+  * Fixed thermal plants with only hot start-up data, which could never start up
+  * Fixed the maximum number of load variations of thermal plants, which was not enforced
+  * Fixed the value of the water in transit to run-of-river plants, which took the value of an upstream reservoir
+  * Fixed the data validation checks that were skipped when some elements were inactive
 
 
 # SDDP 19.0.1rc1
