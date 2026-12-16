@@ -5,6 +5,22 @@ nav_order: 2
 layout: default
 ---
 
+# SDDP 18.0.13rc10
+📅 Date: 2026-12-16<br>
+🔗 Download:
+[Windows](https://www.psr-inc.com/app/link/?t=d&f=sddp-18.0.13rc10-setup.zip)
+\|
+[Windows (Offline)](https://www.psr-inc.com/app/link/?t=d&f=sddp-18.0.13rc10-setup-offline.zip)
+\|
+[Linux](https://www.psr-inc.com/app/link/?t=d&f=sddp-18.0.13rc10-setup-linux.bin)
+
+## Operation Planning Module (SDDP)
+### Fixed issues
+  * Fixed the future cost function calculation for cases with multi-stage generic constraints
+  * Fixed the future cost function calculation for cases with generic constraints that have terms of initial storage of hydro plants
+  * Fixed inconsistencies in the use of climatic variable in the inflow model
+
+
 # SDDP 18.0.13rc9
 📅 Date: 2026-12-11<br>
 🔗 Download:
