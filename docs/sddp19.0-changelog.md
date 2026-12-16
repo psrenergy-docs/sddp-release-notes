@@ -5,6 +5,24 @@ nav_order: 2
 layout: default
 ---
 
+# SDDP 19.0.3rc1
+📅 Date: 2026-12-16<br>
+🔗 Download:
+[Windows](https://www.psr-inc.com/app/link/?t=d&f=sddp-19.0.3rc1-setup.zip)
+\|
+[Windows (Offline)](https://www.psr-inc.com/app/link/?t=d&f=sddp-19.0.3rc1-setup-offline.zip)
+\|
+[Linux](https://www.psr-inc.com/app/link/?t=d&f=sddp-19.0.3rc1-setup-linux.bin)
+
+## Expansion Planning Module (OptGen)
+### Fixed issues
+#### OptGen 1
+  * Fixed the restart of a study run again in a folder that still held a previous run's results
+  * When OptGen fails inside a horizon (e.g. an SDDP error), the restart now resumes that horizon from the iterations already done
+#### OptGen 2
+  * Fixed a failure when a generic constraint uses the commitment of a thermal plant without unit commitment: the term is now ignored, with a warning
+  * Added support for SDDP's circuit overload penalty: when enabled in the SDDP execution options, existing circuits can be overloaded at the penalty cost, and the overload is reported in a new output.
+
 # SDDP 19.0.2
 📅 Date: 2026-12-15<br>
 🔗 Download:
