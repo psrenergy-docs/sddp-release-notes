@@ -5,6 +5,21 @@ nav_order: 2
 layout: default
 ---
 
+# SDDP 18.0.13rc11
+📅 Date: 2026-12-17<br>
+🔗 Download:
+[Windows](https://www.psr-inc.com/app/link/?t=d&f=sddp-18.0.13rc11-setup.zip)
+\|
+[Windows (Offline)](https://www.psr-inc.com/app/link/?t=d&f=sddp-18.0.13rc11-setup-offline.zip)
+\|
+[Linux](https://www.psr-inc.com/app/link/?t=d&f=sddp-18.0.13rc11-setup-linux.bin)
+
+## Operation Planning Module (SDDP)
+### Fixed issues
+  * Hourly representation
+    * Fixed infeasible hourly problems when the thermal commitment is solved with relaxed integrality (binary variables not represented), in cases with ramp constraints and minimum up or down times: the commitment is now passed from one hourly time slice to the next without rounding, so results of cases that already ran with relaxed integrality may change slightly
+
+
 # SDDP 18.0.13rc10
 📅 Date: 2026-12-16<br>
 🔗 Download:
