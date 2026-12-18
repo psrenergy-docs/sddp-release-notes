@@ -5,6 +5,20 @@ nav_order: 2
 layout: default
 ---
 
+# SDDP 18.0.13rc12
+📅 Date: 2026-12-18<br>
+🔗 Download:
+[Windows](https://www.psr-inc.com/app/link/?t=d&f=sddp-18.0.13rc12-setup.zip)
+\|
+[Windows (Offline)](https://www.psr-inc.com/app/link/?t=d&f=sddp-18.0.13rc12-setup-offline.zip)
+\|
+[Linux](https://www.psr-inc.com/app/link/?t=d&f=sddp-18.0.13rc12-setup-linux.bin)
+
+## Operation Planning Module (SDDP)
+### Fixed issues
+  * Fixed use of generic variables in coordinated execution
+
+
 # SDDP 18.0.13rc11
 📅 Date: 2026-12-17<br>
 🔗 Download:
