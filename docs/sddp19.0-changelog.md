@@ -14,6 +14,23 @@ layout: default
 \|
 [Linux](https://www.psr-inc.com/app/link/?t=d&f=sddp-19.0.3rc3-setup-linux.bin)
 
+## Graphical user interface
+### New Features and Improvements
+  * Improved the performance of result charts and dashboards, especially with a large number of series
+  * The interface no longer freezes while result charts and dashboards are processed, and now shows their progress
+  * The Results screen now shows the reason when a chart cannot be generated (e.g. insufficient memory or too much data)
+
+### Fixed issues
+  * Results
+    * Fixed percent charts with many points being shown blank
+    * Fixed missing series in charts that combine deterministic data with data by scenario
+    * Removed the weighted average from the aggregation criteria of agents, which is not supported and caused an error
+    * Fixed the dashboard editor freezing when a message was shown while dragging a chart
+  * Map
+    * Fixed a crash when typing a date, and typed dates not being applied to the map
+    * Fixed neutral buses of converters being shown in the DC bus layer
+    * Fixed the translation of the transformer loading output in the legend
+
 ## Reliability Module (Coral)
 ### New Features and Improvements
   * Incomplete SDDP output files, or with fewer series than the simulation, are now reported
