@@ -5,6 +5,36 @@ nav_order: 2
 layout: default
 ---
 
+# SDDP 19.0.3rc3
+📅 Date: ****-**-**<br>
+🔗 Download:
+[Windows](https://www.psr-inc.com/app/link/?t=d&f=sddp-19.0.3rc3-setup.zip)
+\|
+[Windows (Offline)](https://www.psr-inc.com/app/link/?t=d&f=sddp-19.0.3rc3-setup-offline.zip)
+\|
+[Linux](https://www.psr-inc.com/app/link/?t=d&f=sddp-19.0.3rc3-setup-linux.bin)
+
+## Reliability Module (Coral)
+### New Features and Improvements
+  * Incomplete SDDP output files, or with fewer series than the simulation, are now reported
+  * CVaR parameters outside their valid ranges are now reported before the simulation
+  * Option values in coral.dat are now case-insensitive
+  * Added a warning when coral_filter.dat selects the same scenario more than once
+
+### Fixed issues
+  * Fixed the units of the SDDP output files read by Coral: energy per block or stage was read as hourly, which could hide loss of load
+  * Fixed thermal commitment and other SDDP outputs being ignored depending on the plant order
+  * Fixed power injection scenarios being ignored
+  * Fixed plant ramps being ignored outside reserve groups when joint reserve is disabled
+  * Fixed outages of three-winding transformers being ignored
+  * Fixed the upper bound of circuit flow sum constraints and the operating status of DC links
+  * Fixed the discharge efficiency not being applied to the stored energy of batteries
+  * Fixed the selection of circuits to restore when the limit of circuits out of service (MCCI) is exceeded
+  * Fixed the binary search with a single target (EPNS or LOLP) and its CVaR in parallel runs
+  * Fixed firm capacity being given to existing thermal plants without commitment
+  * Fixed the units in the headers of the network availability (pu) and system EENS CVaR (MWh) outputs
+  * Generation constraint violations are no longer reported in the analytical single-node mode, which does not evaluate them
+
 # SDDP 19.0.3rc2
 📅 Date: 2026-12-17<br>
 🔗 Download:
